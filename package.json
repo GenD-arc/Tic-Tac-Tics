@@ -1,0 +1,21 @@
+{
+  "name": "tic-tac-tics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tic-Tac-Tics: tic-tac-toe with a twist. Ember vs Frost battle to charge their skills.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fontsource/black-ops-one": "5.3.0",
+    "@fontsource/rubik": "5.3.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
